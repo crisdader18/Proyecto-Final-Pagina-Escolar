@@ -1,0 +1,453 @@
+:root{
+    --colorFondo: #F2B120;
+    --colorParrafo: #232329;
+    --colorPrimario: #2A619D;
+    --colorSecundario: #E43445;
+    --colorTerciario: #9c8163;
+    --colorFormulario: #D1CDC5;
+    --colorSombras: #282d31;
+    --colorWhatsapp: #34b7f1;
+    --colorServicios: #2C32C7;
+}
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+/* Icono de whatsapp */
+.icon-whatsapp{
+    font-size: 2.1em;
+    position: fixed;
+    bottom: 1em;
+    left: 1em;
+    background-color: var(--colorWhatsapp);
+    padding: .2em;
+    border-radius: 100%;
+    color: #ffff;
+    box-shadow:  4px 0px 10px var(--colorSombras);
+    z-index: 30000;
+}
+
+.icon-whatsapp:hover{
+    background-color: #075e54;
+    color: black;
+}
+
+/* Icono de Consultas */
+.icon-service{
+    font-size: 2.1em;
+    position: fixed;
+    bottom: 1em;
+    right: 1em;
+    background-color: var(--colorServicios);
+    padding: .2em;
+    border-radius: 100%;
+    color: #ffff;
+    box-shadow: 4px 0px 15px var(--colorSombras);
+    z-index: 30000;
+}
+
+.icon-service:hover{
+    background-color: #5B5B6B;
+    color: black;
+}
+
+/* Inicio del Menu */
+header{
+    background-color: var(--colorFondo) ;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow:  0 0 7px var(--colorSombras);
+}
+
+.menu{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction:  row;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Poppins';
+}
+
+/* .menu a{
+    position: relative;
+    text-decoration: none;
+    color: #333;
+}
+
+.menu a::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background: #ff9800;
+    transition: width 0.3s ease;
+}
+
+.menu a:hover::after{
+    width: 100%;
+} */
+
+.img-logo{
+    height: 5em;
+}
+
+.btn-menu{
+    display: none;
+}
+
+.enlaces{
+    text-align: right;
+}
+
+.enlaces a{
+    color: var(--colorParrafo);
+    text-decoration: none;
+    font-size: 1em;
+    padding: .7em;
+    transition: color 0.3s ease;
+}
+
+.enlaces a:hover{
+    color: var(--colorSecundario);
+}
+
+.boton{
+    background-color: var(--colorPrimario);
+    color: var(--colorSombras);
+    padding: .1em;
+    border-radius: .5em;
+    text-decoration: none;
+    font-weight:  600;
+    margin-right: .5em;
+    margin-left: 1.3em;
+}
+/* RESPOSIVE WEB DESIGN(Menu) */
+@media screen and (max-width:1023px){
+    .menu{
+        flex-direction: column;
+    }
+
+    .btn-menu{
+        display: block;
+    }
+
+    .icono-menu{
+        color: var(--colorPrimario);
+        font-size: 2em;
+        margin-top: .6em;
+    }
+
+    .logo{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+        margin-top: .1em;
+    }
+
+    .enlaces{
+        display: flex;
+        flex-direction:  column;
+        text-align: center;
+    }
+
+    .boton{
+        display: flex;
+        margin: 1em;
+    }
+}
+/* Fin del menu */
+
+/* Inicio de slider(carrusel) */
+.titulo2{
+    text-align: center;
+    font-size: 2.1em;
+    padding-top: 20px;
+    font-family: 'Montserrat';
+    color: #FFFFFF;
+    font-weight: bolder;
+}
+
+.slider-box{
+    max-width: 1000px;
+    /* width: 100%; */
+    width: 90%;
+    height: auto;
+    /* margin: 80px auto 0; */
+    margin: 120px auto 60px auto;
+    overflow: hidden;
+}
+
+.slider-box ul{
+    display: flex;
+    /* padding: 40px; */
+    padding: 0;
+    margin:  0 ;
+    width: 300%;
+    animation: slide 20s infinite alternate ease-in-out;
+}
+
+.slider-box li{
+    width: 100%;
+    list-style: none;
+    position: relative;
+}
+
+.texto{
+    position: absolute;
+    text-align:  center;
+    padding: 0 250px;
+    top: 250px;
+    color: var(--colorSecundario);
+}
+
+.texto p {
+    text-align: center;
+    font-size: 1.2em;
+    padding-top: 1.5em;
+    font-family: 'Poppins';
+    color: #FFD166;
+    font-weight: 900;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.8);
+}
+
+.slider-box img{
+    width: 100%;
+    display: block;
+}
+
+@keyframes slide {
+    0% {margin-left: 0;}
+    25% {margin-left: 0;}
+
+    25% {margin-left: -100%;}
+    45% {margin-left: -100%;}
+
+    75% {margin-left: -200%;}
+    100% {margin-left: -200%;}
+}
+
+/* RESPOSIVE WEB DESIGN(Slider) */
+@media(max-width:991px){
+
+    .slider-box{
+        width: 80%;
+    }
+
+    .texto{
+        top: 30px;
+        padding: 0 15px;
+    }
+
+    .titulo2{
+        font-size: 1.8em;
+        margin-top: .1em;
+    }
+
+    .texto p{
+        font-size: .9em;
+        font-weight: 600;
+    }
+}
+
+/* Fin de slider(carrusel) */
+
+/* Inicio de cards */
+h1{
+    width: 100%;
+    text-align: center;
+    margin: 30px 0;
+}
+
+.cards-grid {
+    display: grid;
+    gap: 1em;
+    grid-template-columns:  repeat(auto-fill, minmax(250px, 1fr));
+}
+
+.card{
+    background-color: #ffff;
+    border-radius: .4em;
+    box-shadow:  0 0 4px var(--colorSombras);
+}
+
+.card-img img{
+    border-radius: .4em .4m 0 0;
+}
+
+.card-content{
+    padding: .5em;
+}
+
+.card-content a{
+    text-decoration: none;
+}
+
+.card-title{
+    font-family: 'Montserrat';
+    font-size: 1em;
+    color: var(--colorParrafo);
+    text-align: center;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.card-info{
+    font-family: 'Poppins';
+    font-size: 1em;
+    background-color: var(--colorPrimario);
+    color: #fff;
+    padding: .5em;
+    border-radius: .5em;
+    text-align: center;
+    display: block;
+    transition:  background-color .3s ease-in-out;
+}
+
+.card-info:hover{
+    background-color: var(--colorFondo);
+    color: var(--colorParrafo);
+    transition:  background-color .3s ease-in-out;
+}
+
+/* Incio del Pie de Pagina */
+
+main{
+    flex: 1;
+}
+
+footer{
+    background-color: var(--colorFondo);
+    display: flex;
+    padding: 0;
+    flex-direction: column;
+    text-align: center;
+}
+
+a {
+    text-decoration:  none;
+}
+
+footer .social{
+    display: flex;
+    justify-content: center;
+    color: var(--colorPrimario);
+    gap: 2.2em;
+    padding: .4em 0;
+}
+
+footer .social a {
+    color: var(--colorPrimario);
+    background-color: #fff;
+    padding: .4em;
+    border-radius: 60%;
+}
+
+footer .social a i{
+    font-size: 1.2em;
+    transition: all .3s ease;
+}
+
+footer .social a i:hover{
+    transform: translateY(-5px);
+}
+
+footer .nav-section{
+    margin-bottom: 1.2em;
+}
+
+footer .nav-section nav{
+    display: flex;
+    justify-content:  center;
+    gap: 2.5em;
+}
+
+footer .nav-section nav a {
+    color: var(--colorParrafo);
+}
+
+footer .copy{
+    padding: 15px 0;
+    background-color: var(--colorSecundario);
+    color: var(--colorParrafo);
+}
+/* Responsive Web Design */
+@media screen and (max-width: 991px){
+    .nav-section nav{
+        flex-direction: column;
+    }
+}
+/* Fin del Pie de Pagina */
+
+/* Inicio del formulario */
+
+.formulario{
+    width: 700px;
+    margin: auto;
+    margin-bottom: 30px;
+    margin-top: 120px;
+    background: var(--colorFormulario);
+    padding: 18px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px var(--colorSombras);;
+}
+
+legend{
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--colorPrimario);
+    padding: 3px 2px;
+}
+
+fieldset{
+    border: 4px solid var(--colorFondo);
+    padding: 20px;
+    margin:20px 0;
+}
+
+
+
+label{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: var(--colorSecundario);
+}
+
+input, select, textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 3px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea{
+    min-height: 200px;
+    max-height: 250px;
+}
+
+button{
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background: var(--colorSecundario);
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: var(--colorTerciario);
+}
+/* Fin del formulario */
